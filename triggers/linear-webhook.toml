@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Linear webhook deliveries, verifies Linear-Signature (HMAC-SHA256), emits linear.<type>.<action> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "linear-webhook.ts"
+
+[extra]
+webhook_secret_env = "LINEAR_WEBHOOK_SECRET"
+agent = ""
+events = "issue.create,comment.create"
+emit_events = "true"
