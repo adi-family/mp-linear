@@ -1,0 +1,6 @@
+name = "Linear"
+description = "Linear's official remote MCP server — search, create, update, and manage issues, projects, cycles, and comments."
+
+[transport]
+kind = "http"
+url = "https://mcp.linear.app/mcp"
